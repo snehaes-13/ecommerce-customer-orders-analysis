@@ -1,0 +1,468 @@
+{
+  "cleaning": {
+    "customers_rows_raw": 858,
+    "orders_rows_raw": 2415,
+    "customers_missing_raw": {
+      "city": 12,
+      "region": 12,
+      "segment": 8,
+      "acquisition_channel": 10
+    },
+    "orders_missing_raw": {
+      "discount": 12,
+      "payment_method": 15
+    },
+    "customers_rows_after_dedup": 850,
+    "orders_rows_after_dedup": 2400,
+    "customer_duplicates_removed": 8,
+    "order_duplicates_removed": 15,
+    "median_discount_used_for_fill": 0.14,
+    "discount_values_filled": 12,
+    "orders_dropped_missing_key_fields": 0,
+    "orders_with_unknown_customer": 0,
+    "order_value_q1": 1408.18,
+    "order_value_q3": 5904.51,
+    "order_value_iqr_upper_fence": 12649.0,
+    "order_value_outliers_above_fence": 190,
+    "order_value_max": 66067.72,
+    "customers_rows_clean": 850,
+    "orders_rows_clean": 2400,
+    "missing_after_cleaning": 0
+  },
+  "kpis": {
+    "total_customers": 850,
+    "customers_who_ordered_completed": 722,
+    "customers_never_completed_order": 128,
+    "total_orders_clean": 2400,
+    "completed_orders": 2009,
+    "order_date_min": "2024-01-01",
+    "order_date_max": "2025-06-28",
+    "total_revenue_completed_inr": 9600131.62,
+    "average_order_value_inr": 4778.56,
+    "median_order_value_inr": 2712.53,
+    "orders_per_buyer": 2.78,
+    "repeat_buyers": 501,
+    "one_time_buyers": 221,
+    "repeat_purchase_rate_pct": 69.39,
+    "revenue_from_repeat_buyers_pct": 92.12,
+    "cancellation_rate_pct": 7.83,
+    "return_rate_pct": 5.96,
+    "status_counts": {
+      "Completed": 2009,
+      "Cancelled": 188,
+      "Returned": 143,
+      "Shipped": 60
+    },
+    "cod_cancellation_rate_pct": 13.65,
+    "prepaid_cancellation_rate_pct": 6.66,
+    "avg_discount_pct": 14.18,
+    "best_revenue_month": "2024-12-01",
+    "best_revenue_month_inr": 1001974.07,
+    "revenue_by_segment": [
+      {
+        "segment": "Premium",
+        "revenue": 4862968.12,
+        "orders": 698,
+        "customers": 164,
+        "avg_order_value": 6967.0
+      },
+      {
+        "segment": "Regular",
+        "revenue": 3902627.48,
+        "orders": 960,
+        "customers": 375,
+        "avg_order_value": 4065.24
+      },
+      {
+        "segment": "Budget",
+        "revenue": 777722.68,
+        "orders": 334,
+        "customers": 175,
+        "avg_order_value": 2328.51
+      },
+      {
+        "segment": "Unknown",
+        "revenue": 56813.34,
+        "orders": 17,
+        "customers": 8,
+        "avg_order_value": 3341.96
+      }
+    ],
+    "revenue_by_category": [
+      {
+        "category": "Electronics",
+        "revenue": 4470328.26,
+        "orders": 407,
+        "avg_order_value": 10983.61
+      },
+      {
+        "category": "Fashion",
+        "revenue": 1971307.52,
+        "orders": 400,
+        "avg_order_value": 4928.27
+      },
+      {
+        "category": "Home & Living",
+        "revenue": 1496608.62,
+        "orders": 377,
+        "avg_order_value": 3969.78
+      },
+      {
+        "category": "Sports",
+        "revenue": 988442.69,
+        "orders": 403,
+        "avg_order_value": 2452.71
+      },
+      {
+        "category": "Beauty",
+        "revenue": 673444.53,
+        "orders": 422,
+        "avg_order_value": 1595.84
+      }
+    ],
+    "top_products": [
+      {
+        "product": "Smart Watch",
+        "category": "Electronics",
+        "revenue": 2474589.18,
+        "orders": 163,
+        "units": 252
+      },
+      {
+        "product": "Bluetooth Speaker",
+        "category": "Electronics",
+        "revenue": 1109801.38,
+        "orders": 117,
+        "units": 182
+      },
+      {
+        "product": "Wireless Earbuds",
+        "category": "Electronics",
+        "revenue": 885937.7,
+        "orders": 127,
+        "units": 190
+      },
+      {
+        "product": "Running Shoes",
+        "category": "Fashion",
+        "revenue": 819493.43,
+        "orders": 135,
+        "units": 226
+      },
+      {
+        "product": "Denim Jacket",
+        "category": "Fashion",
+        "revenue": 714596.86,
+        "orders": 138,
+        "units": 211
+      },
+      {
+        "product": "Ceramic Dinner Set",
+        "category": "Home & Living",
+        "revenue": 619056.0,
+        "orders": 130,
+        "units": 202
+      },
+      {
+        "product": "Dumbbell Set",
+        "category": "Sports",
+        "revenue": 578043.65,
+        "orders": 138,
+        "units": 227
+      },
+      {
+        "product": "Table Lamp",
+        "category": "Home & Living",
+        "revenue": 461608.02,
+        "orders": 126,
+        "units": 204
+      },
+      {
+        "product": "Cotton Kurta Set",
+        "category": "Fashion",
+        "revenue": 437217.23,
+        "orders": 127,
+        "units": 202
+      },
+      {
+        "product": "Cotton Bedsheet Set",
+        "category": "Home & Living",
+        "revenue": 415944.6,
+        "orders": 121,
+        "units": 192
+      }
+    ],
+    "payment_mix": [
+      {
+        "payment_method": "UPI",
+        "orders": 890,
+        "revenue": 4391399.45,
+        "order_share_pct": 44.3
+      },
+      {
+        "payment_method": "Card",
+        "orders": 542,
+        "revenue": 2647056.02,
+        "order_share_pct": 26.98
+      },
+      {
+        "payment_method": "Cash on Delivery",
+        "orders": 313,
+        "revenue": 1415618.75,
+        "order_share_pct": 15.58
+      },
+      {
+        "payment_method": "Net Banking",
+        "orders": 137,
+        "revenue": 525467.08,
+        "order_share_pct": 6.82
+      },
+      {
+        "payment_method": "Wallet",
+        "orders": 116,
+        "revenue": 581467.57,
+        "order_share_pct": 5.77
+      },
+      {
+        "payment_method": "Unknown",
+        "orders": 11,
+        "revenue": 39122.75,
+        "order_share_pct": 0.55
+      }
+    ],
+    "monthly": [
+      {
+        "month": "2024-01-01",
+        "revenue": 372775.26,
+        "orders": 82,
+        "mom_revenue_growth_pct": null
+      },
+      {
+        "month": "2024-02-01",
+        "revenue": 286536.65,
+        "orders": 55,
+        "mom_revenue_growth_pct": -23.13
+      },
+      {
+        "month": "2024-03-01",
+        "revenue": 385933.84,
+        "orders": 75,
+        "mom_revenue_growth_pct": 34.69
+      },
+      {
+        "month": "2024-04-01",
+        "revenue": 389064.36,
+        "orders": 88,
+        "mom_revenue_growth_pct": 0.81
+      },
+      {
+        "month": "2024-05-01",
+        "revenue": 326117.6,
+        "orders": 89,
+        "mom_revenue_growth_pct": -16.18
+      },
+      {
+        "month": "2024-06-01",
+        "revenue": 477898.3,
+        "orders": 87,
+        "mom_revenue_growth_pct": 46.54
+      },
+      {
+        "month": "2024-07-01",
+        "revenue": 627426.47,
+        "orders": 117,
+        "mom_revenue_growth_pct": 31.29
+      },
+      {
+        "month": "2024-08-01",
+        "revenue": 436896.2,
+        "orders": 111,
+        "mom_revenue_growth_pct": -30.37
+      },
+      {
+        "month": "2024-09-01",
+        "revenue": 589722.91,
+        "orders": 111,
+        "mom_revenue_growth_pct": 34.98
+      },
+      {
+        "month": "2024-10-01",
+        "revenue": 686618.86,
+        "orders": 175,
+        "mom_revenue_growth_pct": 16.43
+      },
+      {
+        "month": "2024-11-01",
+        "revenue": 788621.54,
+        "orders": 156,
+        "mom_revenue_growth_pct": 14.86
+      },
+      {
+        "month": "2024-12-01",
+        "revenue": 1001974.07,
+        "orders": 159,
+        "mom_revenue_growth_pct": 27.05
+      },
+      {
+        "month": "2025-01-01",
+        "revenue": 655906.5,
+        "orders": 152,
+        "mom_revenue_growth_pct": -34.54
+      },
+      {
+        "month": "2025-02-01",
+        "revenue": 648733.71,
+        "orders": 111,
+        "mom_revenue_growth_pct": -1.09
+      },
+      {
+        "month": "2025-03-01",
+        "revenue": 557666.09,
+        "orders": 123,
+        "mom_revenue_growth_pct": -14.04
+      },
+      {
+        "month": "2025-04-01",
+        "revenue": 477664.45,
+        "orders": 99,
+        "mom_revenue_growth_pct": -14.35
+      },
+      {
+        "month": "2025-05-01",
+        "revenue": 384944.55,
+        "orders": 99,
+        "mom_revenue_growth_pct": -19.41
+      },
+      {
+        "month": "2025-06-01",
+        "revenue": 505630.26,
+        "orders": 120,
+        "mom_revenue_growth_pct": 31.35
+      }
+    ],
+    "cohort_summary": [
+      {
+        "signup_quarter": "2023Q1",
+        "customers": 134,
+        "buyers": 120,
+        "repeat_buyers": 92,
+        "buyer_rate_pct": 89.6,
+        "repeat_rate_among_buyers_pct": 76.7
+      },
+      {
+        "signup_quarter": "2023Q2",
+        "customers": 154,
+        "buyers": 126,
+        "repeat_buyers": 87,
+        "buyer_rate_pct": 81.8,
+        "repeat_rate_among_buyers_pct": 69.0
+      },
+      {
+        "signup_quarter": "2023Q3",
+        "customers": 113,
+        "buyers": 95,
+        "repeat_buyers": 64,
+        "buyer_rate_pct": 84.1,
+        "repeat_rate_among_buyers_pct": 67.4
+      },
+      {
+        "signup_quarter": "2023Q4",
+        "customers": 118,
+        "buyers": 97,
+        "repeat_buyers": 73,
+        "buyer_rate_pct": 82.2,
+        "repeat_rate_among_buyers_pct": 75.3
+      },
+      {
+        "signup_quarter": "2024Q1",
+        "customers": 110,
+        "buyers": 92,
+        "repeat_buyers": 58,
+        "buyer_rate_pct": 83.6,
+        "repeat_rate_among_buyers_pct": 63.0
+      },
+      {
+        "signup_quarter": "2024Q2",
+        "customers": 81,
+        "buyers": 75,
+        "repeat_buyers": 46,
+        "buyer_rate_pct": 92.6,
+        "repeat_rate_among_buyers_pct": 61.3
+      },
+      {
+        "signup_quarter": "2024Q3",
+        "customers": 69,
+        "buyers": 56,
+        "repeat_buyers": 40,
+        "buyer_rate_pct": 81.2,
+        "repeat_rate_among_buyers_pct": 71.4
+      },
+      {
+        "signup_quarter": "2024Q4",
+        "customers": 51,
+        "buyers": 45,
+        "repeat_buyers": 28,
+        "buyer_rate_pct": 88.2,
+        "repeat_rate_among_buyers_pct": 62.2
+      },
+      {
+        "signup_quarter": "2025Q1",
+        "customers": 20,
+        "buyers": 16,
+        "repeat_buyers": 13,
+        "buyer_rate_pct": 80.0,
+        "repeat_rate_among_buyers_pct": 81.2
+      }
+    ]
+  },
+  "rfm_summary": [
+    {
+      "rfm_segment": "Champions",
+      "customers": 174,
+      "avg_recency_days": 47.21,
+      "avg_frequency": 5.0,
+      "avg_monetary_inr": 26301.73,
+      "total_monetary_inr": 4576501.5
+    },
+    {
+      "rfm_segment": "Loyal",
+      "customers": 115,
+      "avg_recency_days": 174.84,
+      "avg_frequency": 4.1,
+      "avg_monetary_inr": 19747.74,
+      "total_monetary_inr": 2270990.06
+    },
+    {
+      "rfm_segment": "Regular",
+      "customers": 124,
+      "avg_recency_days": 108.81,
+      "avg_frequency": 1.85,
+      "avg_monetary_inr": 7696.32,
+      "total_monetary_inr": 954343.16
+    },
+    {
+      "rfm_segment": "Hibernating",
+      "customers": 179,
+      "avg_recency_days": 324.73,
+      "avg_frequency": 1.17,
+      "avg_monetary_inr": 3902.96,
+      "total_monetary_inr": 698629.01
+    },
+    {
+      "rfm_segment": "At Risk",
+      "customers": 65,
+      "avg_recency_days": 270.6,
+      "avg_frequency": 2.14,
+      "avg_monetary_inr": 9955.23,
+      "total_monetary_inr": 647090.27
+    },
+    {
+      "rfm_segment": "New / Promising",
+      "customers": 65,
+      "avg_recency_days": 43.42,
+      "avg_frequency": 1.37,
+      "avg_monetary_inr": 6962.73,
+      "total_monetary_inr": 452577.62
+    }
+  ]
+}

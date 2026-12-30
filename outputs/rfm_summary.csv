@@ -1,0 +1,7 @@
+rfm_segment,customers,avg_recency_days,avg_frequency,avg_monetary_inr,total_monetary_inr
+Champions,174,47.21,5.0,26301.73,4576501.5
+Loyal,115,174.84,4.1,19747.74,2270990.06
+Regular,124,108.81,1.85,7696.32,954343.16
+Hibernating,179,324.73,1.17,3902.96,698629.01
+At Risk,65,270.6,2.14,9955.23,647090.27
+New / Promising,65,43.42,1.37,6962.73,452577.62

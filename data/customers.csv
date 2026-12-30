@@ -1,0 +1,859 @@
+customer_id,signup_date,city,region,segment,acquisition_channel
+CUST1001,2024-11-15,Jaipur,North,Regular,Referral
+CUST1002,2023-05-08,Bengaluru,South,Regular,Organic Search
+CUST1003,2023-04-07,Bengaluru,South,Premium,Organic Search
+CUST1004,2023-12-19,Ahmedabad,West,Budget,Social Media
+CUST1005,2024-07-08,Hyderabad,South,Regular,Organic Search
+CUST1006,2023-03-28,Mumbai,West,Premium,Social Media
+CUST1007,2024-06-05,Hyderabad,South,Budget,Email
+CUST1008,2024-04-12,Bengaluru,South,Budget,Referral
+CUST1009,2023-06-12,Chennai,South,Budget,Referral
+CUST1010,2024-01-01,Bengaluru,South,Regular,Paid Ads
+CUST1011,2023-04-15,Chennai,South,Budget,Referral
+CUST1012,2023-10-10,Kolkata,East,Regular,Organic Search
+CUST1013,2023-11-15,Mumbai,West,Regular,Organic Search
+CUST1014,2024-01-24,Chennai,South,Premium,Social Media
+CUST1015,2023-05-14,Bengaluru,South,Regular,Organic Search
+CUST1016,2023-01-10,Pune,West,Budget,Referral
+CUST1017,2024-10-14,Hyderabad,South,Regular,Social Media
+CUST1018,2023-08-11,Mumbai,West,Regular,Email
+CUST1019,2023-08-15,Ahmedabad,West,Budget,Paid Ads
+CUST1020,2024-09-25,Delhi,North,Regular,Paid Ads
+CUST1021,2023-08-29,Jaipur,North,Regular,Social Media
+CUST1022,2023-08-07,Chennai,South,Budget,Organic Search
+CUST1023,2024-11-09,Mumbai,West,Budget,Paid Ads
+CUST1024,2023-11-04,Mumbai,West,Budget,Social Media
+CUST1025,2024-04-18,Lucknow,North,Budget,Email
+CUST1026,2023-04-15,Pune,West,Budget,Social Media
+CUST1027,2023-03-30,Chennai,South,Budget,Organic Search
+CUST1028,2023-10-03,Hyderabad,South,Regular,Paid Ads
+CUST1029,2023-03-13,Delhi,North,Premium,Social Media
+CUST1030,2023-08-03,Ahmedabad,West,Regular,Organic Search
+CUST1031,2024-03-05,Pune,West,Budget,Paid Ads
+CUST1032,2024-03-21,Bengaluru,South,Regular,Organic Search
+CUST1033,2023-10-29,Pune,West,Budget,Organic Search
+CUST1034,2024-04-15,Mumbai,West,Premium,Paid Ads
+CUST1035,2023-05-27,Pune,West,Regular,Organic Search
+CUST1036,2023-03-14,Ahmedabad,West,Regular,Social Media
+CUST1037,2024-05-05,Pune,West,Regular,Organic Search
+CUST1038,2024-01-31,Pune,West,Premium,Social Media
+CUST1039,2024-02-29,Chennai,South,Premium,Organic Search
+CUST1040,2023-06-10,Bengaluru,South,Budget,Referral
+CUST1041,2023-10-12,Mumbai,West,Regular,Organic Search
+CUST1042,2024-10-05,Chennai,South,Premium,Paid Ads
+CUST1043,2024-03-14,Chennai,South,Premium,Paid Ads
+CUST1044,2023-07-31,Delhi,North,Regular,Organic Search
+CUST1045,2023-10-14,Ahmedabad,West,Premium,Paid Ads
+CUST1046,2023-04-17,Lucknow,North,Budget,Referral
+CUST1047,2023-09-15,Bengaluru,South,Budget,Email
+CUST1048,2023-11-09,Lucknow,North,Regular,Paid Ads
+CUST1049,2024-02-18,Bengaluru,South,Regular,Organic Search
+CUST1050,2025-02-14,Lucknow,North,Premium,Social Media
+CUST1051,2023-05-24,Pune,West,Regular,Social Media
+CUST1052,2023-02-04,Hyderabad,South,Budget,Organic Search
+CUST1053,2024-06-20,Mumbai,West,Regular,Referral
+CUST1054,2024-03-26,Hyderabad,South,Budget,Paid Ads
+CUST1055,2023-06-27,Kolkata,East,Regular,Social Media
+CUST1056,2024-05-21,Hyderabad,South,Regular,Paid Ads
+CUST1057,2023-07-26,Jaipur,North,Regular,Paid Ads
+CUST1058,2024-01-26,Chennai,South,Regular,Organic Search
+CUST1059,2023-07-03,Delhi,North,Budget,Referral
+CUST1060,2024-01-26,Mumbai,West,Premium,Organic Search
+CUST1061,2024-01-20,Hyderabad,South,Budget,Referral
+CUST1062,2023-06-08,Bengaluru,South,Budget,Referral
+CUST1063,2023-11-02,Pune,West,Regular,Social Media
+CUST1064,2024-01-30,Mumbai,West,Regular,Organic Search
+CUST1065,2023-09-18,Chennai,South,Regular,Organic Search
+CUST1066,2023-03-23,Bengaluru,South,Regular,Paid Ads
+CUST1067,2023-02-21,Pune,West,Budget,Social Media
+CUST1068,2024-03-13,Hyderabad,South,Regular,Email
+CUST1069,2023-07-02,Jaipur,North,Budget,Paid Ads
+CUST1070,2024-03-28,Jaipur,North,Regular,Referral
+CUST1071,2023-07-03,Bengaluru,South,Regular,Organic Search
+CUST1072,2023-08-28,Kolkata,East,Budget,Paid Ads
+CUST1073,2024-05-05,Lucknow,North,Regular,Organic Search
+CUST1074,2024-02-04,Lucknow,North,Budget,Social Media
+CUST1075,2023-04-14,Delhi,North,Premium,Organic Search
+CUST1076,2023-10-19,Hyderabad,South,Budget,Organic Search
+CUST1077,2023-10-04,Jaipur,North,Budget,Referral
+CUST1078,2023-02-12,Pune,West,Budget,Paid Ads
+CUST1079,2023-10-05,Kolkata,East,Regular,Organic Search
+CUST1080,2023-04-11,Delhi,North,Budget,Organic Search
+CUST1081,2023-04-23,Ahmedabad,West,Regular,Paid Ads
+CUST1082,2024-12-29,Pune,West,Budget,Paid Ads
+CUST1083,2024-07-26,Chennai,South,Premium,Organic Search
+CUST1084,2023-10-17,Mumbai,West,Regular,Social Media
+CUST1085,2023-01-13,Mumbai,West,Regular,Organic Search
+CUST1086,2023-02-05,Jaipur,North,Regular,Social Media
+CUST1087,2024-02-11,Bengaluru,South,Regular,Paid Ads
+CUST1088,2023-03-05,Chennai,South,Budget,Organic Search
+CUST1089,2023-03-23,Delhi,North,Regular,Organic Search
+CUST1090,2023-08-14,Mumbai,West,Budget,Organic Search
+CUST1091,2024-10-26,Hyderabad,South,Premium,Organic Search
+CUST1092,2023-01-11,Delhi,North,Budget,Paid Ads
+CUST1093,2023-05-02,Mumbai,West,Budget,Email
+CUST1094,2023-05-24,Ahmedabad,West,Regular,Referral
+CUST1095,2023-10-26,Mumbai,West,Budget,Paid Ads
+CUST1096,2023-03-11,Lucknow,North,Budget,Social Media
+CUST1097,2024-08-11,Pune,West,Budget,Social Media
+CUST1098,2024-05-24,Jaipur,North,Regular,Referral
+CUST1099,2023-12-18,Pune,West,Regular,Organic Search
+CUST1100,2023-12-02,Bengaluru,South,Budget,Organic Search
+CUST1101,2024-01-29,Ahmedabad,West,Regular,Paid Ads
+CUST1102,2023-03-11,Delhi,North,Budget,Organic Search
+CUST1103,2024-02-16,Chennai,South,Regular,Paid Ads
+CUST1104,2023-11-02,Jaipur,North,Budget,Referral
+CUST1105,2023-03-09,Bengaluru,South,Premium,Email
+CUST1106,2023-04-05,Mumbai,West,Premium,Organic Search
+CUST1107,2024-01-26,Chennai,South,Budget,Paid Ads
+CUST1108,2023-04-24,Jaipur,North,Budget,Paid Ads
+CUST1109,2023-05-20,Jaipur,North,Budget,Paid Ads
+CUST1110,2023-01-17,Pune,West,Budget,Social Media
+CUST1111,2024-03-23,Delhi,North,Regular,Organic Search
+CUST1112,2023-04-14,Jaipur,North,Regular,Referral
+CUST1113,2024-04-18,Bengaluru,South,Premium,Email
+CUST1114,2024-10-10,Chennai,South,Regular,Social Media
+CUST1115,2023-06-18,Delhi,North,Regular,Social Media
+CUST1116,2023-12-07,Hyderabad,South,Budget,Paid Ads
+CUST1117,2023-10-13,Chennai,South,Premium,Paid Ads
+CUST1118,2023-07-13,Hyderabad,South,Premium,Organic Search
+CUST1119,2023-04-23,Bengaluru,South,Regular,Social Media
+CUST1120,2023-09-30,Bengaluru,South,Premium,Organic Search
+CUST1121,2023-10-26,Pune,West,Regular,Referral
+CUST1122,2023-08-27,Bengaluru,South,Regular,Paid Ads
+CUST1123,2023-02-17,Hyderabad,South,Regular,Paid Ads
+CUST1124,2023-04-17,Delhi,North,Regular,Paid Ads
+CUST1125,2024-08-20,Mumbai,West,Budget,Email
+CUST1126,2023-05-08,Delhi,North,Regular,Organic Search
+CUST1127,2023-04-19,Hyderabad,South,Regular,Organic Search
+CUST1128,2025-03-06,Pune,West,Regular,Organic Search
+CUST1129,2024-06-06,Bengaluru,South,Premium,Social Media
+CUST1130,2024-10-07,,,Regular,Email
+CUST1131,2023-05-01,Kolkata,East,Budget,Organic Search
+CUST1132,2023-10-24,Jaipur,North,Regular,Email
+CUST1133,2024-06-25,Chennai,South,Regular,Organic Search
+CUST1134,2023-01-11,Hyderabad,South,Regular,Social Media
+CUST1135,2023-06-26,Delhi,North,Budget,Organic Search
+CUST1136,2023-06-01,Bengaluru,South,Regular,Paid Ads
+CUST1137,2023-02-19,Mumbai,West,Regular,Social Media
+CUST1138,2024-08-29,Bengaluru,South,Budget,Paid Ads
+CUST1139,2024-06-25,Pune,West,Regular,Organic Search
+CUST1140,2024-03-28,Lucknow,North,Regular,Referral
+CUST1141,2024-04-05,Delhi,North,Premium,Email
+CUST1142,2023-04-04,Delhi,North,Premium,Paid Ads
+CUST1143,2024-05-06,Delhi,North,Budget,Social Media
+CUST1144,2023-07-04,Bengaluru,South,Regular,Referral
+CUST1145,2024-10-14,Mumbai,West,Regular,Organic Search
+CUST1146,2023-12-01,Jaipur,North,Regular,Referral
+CUST1147,2023-06-07,Bengaluru,South,Premium,Organic Search
+CUST1148,2024-05-18,Bengaluru,South,Budget,Referral
+CUST1149,2023-12-21,Pune,West,Regular,Organic Search
+CUST1150,2023-02-09,Hyderabad,South,Budget,Organic Search
+CUST1151,2024-03-09,Mumbai,West,Regular,Paid Ads
+CUST1152,2023-11-09,Chennai,South,Regular,Paid Ads
+CUST1153,2023-03-07,Delhi,North,Premium,Referral
+CUST1154,2023-01-14,Bengaluru,South,Budget,Email
+CUST1155,2023-05-19,Kolkata,East,Premium,
+CUST1156,2024-06-24,Chennai,South,Premium,Organic Search
+CUST1157,2024-07-20,Ahmedabad,West,Budget,Paid Ads
+CUST1158,2023-02-10,Bengaluru,South,Regular,Paid Ads
+CUST1159,2023-06-15,Mumbai,West,Regular,Paid Ads
+CUST1160,2024-02-07,Bengaluru,South,Regular,Referral
+CUST1161,2024-02-21,Chennai,South,Budget,Referral
+CUST1162,2023-03-06,Kolkata,East,Regular,Organic Search
+CUST1163,2024-05-13,Pune,West,Regular,Paid Ads
+CUST1164,2023-08-08,Delhi,North,Regular,Social Media
+CUST1165,2024-01-27,Ahmedabad,West,Regular,Paid Ads
+CUST1166,2023-03-06,Delhi,North,Regular,Organic Search
+CUST1167,2023-03-09,Lucknow,North,Premium,Paid Ads
+CUST1168,2023-04-08,Mumbai,West,Premium,Paid Ads
+CUST1169,2023-01-06,Bengaluru,South,Regular,Organic Search
+CUST1170,2025-01-07,Jaipur,North,Budget,Referral
+CUST1171,2023-07-15,Jaipur,North,Premium,Paid Ads
+CUST1172,2023-05-27,Delhi,North,Regular,Social Media
+CUST1173,2023-12-01,Hyderabad,South,Budget,Paid Ads
+CUST1174,2023-05-21,Bengaluru,South,Budget,Referral
+CUST1175,2023-04-21,Delhi,North,Regular,Organic Search
+CUST1176,2024-08-07,Delhi,North,Regular,Organic Search
+CUST1177,2023-03-08,Ahmedabad,West,Regular,Paid Ads
+CUST1178,2023-05-04,Lucknow,North,Regular,Paid Ads
+CUST1179,2024-05-17,Ahmedabad,West,Premium,Organic Search
+CUST1180,2023-12-03,Mumbai,West,Regular,Referral
+CUST1181,2024-03-14,Hyderabad,South,Regular,Organic Search
+CUST1182,2024-07-03,Lucknow,North,Regular,Organic Search
+CUST1183,2024-06-30,Bengaluru,South,Regular,Paid Ads
+CUST1184,2024-07-07,Delhi,North,Regular,Referral
+CUST1185,2023-03-19,Kolkata,East,Regular,Referral
+CUST1186,2023-08-15,Kolkata,East,Budget,Social Media
+CUST1187,2024-01-10,Bengaluru,South,Budget,Social Media
+CUST1188,2024-08-22,Pune,West,Regular,Social Media
+CUST1189,2023-03-24,Jaipur,North,Regular,Social Media
+CUST1190,2023-06-11,Chennai,South,Regular,Organic Search
+CUST1191,2023-09-25,Bengaluru,South,Premium,Social Media
+CUST1192,2023-09-26,Jaipur,North,Budget,Referral
+CUST1193,2023-01-14,,,Premium,Paid Ads
+CUST1194,2024-09-04,Pune,West,Regular,Social Media
+CUST1195,2024-04-13,Chennai,South,Regular,
+CUST1196,2024-11-06,Bengaluru,South,Premium,Paid Ads
+CUST1197,2024-04-29,Bengaluru,South,Premium,Organic Search
+CUST1198,2024-03-17,Bengaluru,South,Regular,Social Media
+CUST1199,2024-04-09,Lucknow,North,Budget,Referral
+CUST1200,2024-12-21,,,Regular,Organic Search
+CUST1201,2024-11-06,Delhi,North,Regular,Paid Ads
+CUST1202,2025-02-26,Chennai,South,Premium,Organic Search
+CUST1203,2023-05-07,Mumbai,West,Regular,Organic Search
+CUST1204,2023-10-22,Mumbai,West,Premium,Email
+CUST1205,2023-05-25,Lucknow,North,Regular,Paid Ads
+CUST1206,2023-02-06,Jaipur,North,Budget,Paid Ads
+CUST1207,2024-08-10,Ahmedabad,West,Regular,Organic Search
+CUST1208,2023-10-20,Lucknow,North,Regular,Email
+CUST1209,2023-06-15,Delhi,North,Premium,Organic Search
+CUST1210,2024-04-19,Bengaluru,South,Premium,Social Media
+CUST1211,2024-08-25,Mumbai,West,Regular,Organic Search
+CUST1212,2024-10-18,Mumbai,West,Budget,Organic Search
+CUST1213,2024-09-17,Mumbai,West,Regular,Social Media
+CUST1214,2023-07-12,Chennai,South,Regular,Organic Search
+CUST1215,2023-09-28,Mumbai,West,Regular,Social Media
+CUST1216,2023-08-18,Bengaluru,South,Premium,Organic Search
+CUST1217,2023-03-09,Hyderabad,South,Premium,Social Media
+CUST1218,2025-01-15,Bengaluru,South,Regular,Referral
+CUST1219,2023-04-07,Mumbai,West,Regular,Social Media
+CUST1220,2024-02-08,Bengaluru,South,Regular,Organic Search
+CUST1221,2023-03-18,,,Budget,Social Media
+CUST1222,2023-08-14,Mumbai,West,Budget,Email
+CUST1223,2024-01-29,Pune,West,Budget,Organic Search
+CUST1224,2024-12-08,Mumbai,West,Budget,Organic Search
+CUST1225,2024-09-27,Delhi,North,Budget,Referral
+CUST1226,2023-08-03,Mumbai,West,Budget,Organic Search
+CUST1227,2023-02-23,Delhi,North,Budget,Social Media
+CUST1228,2023-10-30,Mumbai,West,Budget,Referral
+CUST1229,2023-05-07,Ahmedabad,West,Budget,Organic Search
+CUST1230,2023-08-16,Hyderabad,South,Budget,Social Media
+CUST1231,2024-01-24,Delhi,North,Regular,Social Media
+CUST1232,2023-07-01,Bengaluru,South,Regular,Paid Ads
+CUST1233,2024-06-08,Pune,West,Regular,Referral
+CUST1234,2023-10-23,Delhi,North,Budget,Organic Search
+CUST1235,2023-03-21,Lucknow,North,Regular,Paid Ads
+CUST1236,2023-03-15,Delhi,North,Budget,Referral
+CUST1237,2024-02-07,Jaipur,North,Budget,Organic Search
+CUST1238,2023-03-03,Lucknow,North,,Referral
+CUST1239,2023-06-01,Mumbai,West,Regular,Organic Search
+CUST1240,2023-04-14,Pune,West,Budget,Paid Ads
+CUST1241,2024-01-20,Delhi,North,Budget,Organic Search
+CUST1242,2024-09-07,Jaipur,North,Budget,Social Media
+CUST1243,2024-10-09,Delhi,North,Budget,Referral
+CUST1244,2024-08-14,Ahmedabad,West,Regular,Referral
+CUST1245,2023-04-17,Mumbai,West,Regular,Email
+CUST1246,2024-02-04,Ahmedabad,West,Premium,Social Media
+CUST1247,2023-09-24,Jaipur,North,Budget,Referral
+CUST1248,2023-08-18,Delhi,North,Regular,Paid Ads
+CUST1249,2023-01-23,Hyderabad,South,Budget,Email
+CUST1250,2023-07-29,Delhi,North,Budget,Social Media
+CUST1251,2025-02-15,Delhi,North,Regular,Referral
+CUST1252,2023-02-05,Delhi,North,Regular,Organic Search
+CUST1253,2024-12-21,Kolkata,East,Premium,Paid Ads
+CUST1254,2024-10-20,Bengaluru,South,Budget,Social Media
+CUST1255,2024-01-22,Bengaluru,South,Regular,Organic Search
+CUST1256,2024-04-04,Kolkata,East,Premium,Organic Search
+CUST1257,2023-05-21,Delhi,North,Budget,Email
+CUST1258,2023-02-20,Kolkata,East,Regular,Paid Ads
+CUST1259,2023-12-08,Jaipur,North,Budget,Organic Search
+CUST1260,2023-11-22,Bengaluru,South,Regular,Paid Ads
+CUST1261,2024-01-08,Mumbai,West,Regular,Paid Ads
+CUST1262,2023-10-26,Mumbai,West,Premium,Social Media
+CUST1263,2024-03-04,Hyderabad,South,Regular,Email
+CUST1264,2024-04-25,Delhi,North,Regular,Email
+CUST1265,2024-04-15,Kolkata,East,Budget,Social Media
+CUST1266,2023-06-18,Mumbai,West,Regular,Social Media
+CUST1267,2023-02-13,Bengaluru,South,Regular,Paid Ads
+CUST1268,2023-01-12,Kolkata,East,Regular,Referral
+CUST1269,2023-04-14,Delhi,North,Regular,Organic Search
+CUST1270,2024-06-28,Hyderabad,South,Budget,Organic Search
+CUST1271,2023-03-12,Ahmedabad,West,Premium,Email
+CUST1272,2024-04-22,Bengaluru,South,Budget,Referral
+CUST1273,2023-01-20,Delhi,North,Regular,Paid Ads
+CUST1274,2024-08-22,Pune,West,Premium,Social Media
+CUST1275,2023-08-16,Bengaluru,South,Regular,Paid Ads
+CUST1276,2024-05-24,Pune,West,Premium,Paid Ads
+CUST1277,2024-10-24,Delhi,North,Budget,Organic Search
+CUST1278,2024-07-27,Lucknow,North,Regular,Organic Search
+CUST1279,2023-10-11,Chennai,South,Regular,Paid Ads
+CUST1280,2024-09-19,Delhi,North,Regular,Paid Ads
+CUST1281,2023-03-12,Bengaluru,South,Regular,Paid Ads
+CUST1282,2023-01-10,Kolkata,East,Budget,Organic Search
+CUST1283,2023-07-11,Delhi,North,Budget,Email
+CUST1284,2023-03-11,Jaipur,North,Regular,Social Media
+CUST1285,2023-06-06,Bengaluru,South,Budget,Referral
+CUST1286,2023-11-14,Delhi,North,Budget,Organic Search
+CUST1287,2023-07-25,Ahmedabad,West,Regular,Social Media
+CUST1288,2023-05-29,Bengaluru,South,Budget,Referral
+CUST1289,2024-08-23,Ahmedabad,West,Premium,Paid Ads
+CUST1290,2023-05-19,Mumbai,West,Budget,Organic Search
+CUST1291,2024-04-13,Bengaluru,South,Budget,Organic Search
+CUST1292,2023-04-11,Ahmedabad,West,Premium,Organic Search
+CUST1293,2024-10-03,Jaipur,North,Budget,Paid Ads
+CUST1294,2023-10-02,Ahmedabad,West,Budget,Paid Ads
+CUST1295,2023-02-27,Hyderabad,South,Regular,Organic Search
+CUST1296,2024-06-08,Bengaluru,South,Regular,Social Media
+CUST1297,2023-12-01,Pune,West,Budget,Organic Search
+CUST1298,2024-03-29,Mumbai,West,Budget,Paid Ads
+CUST1299,2023-06-23,Delhi,North,Premium,Social Media
+CUST1300,2023-08-08,Lucknow,North,Regular,Organic Search
+CUST1301,2024-07-18,Delhi,North,Regular,Organic Search
+CUST1302,2024-03-13,Kolkata,East,Regular,Organic Search
+CUST1303,2023-06-08,Jaipur,North,Regular,Organic Search
+CUST1304,2023-03-18,Chennai,South,Premium,Paid Ads
+CUST1305,2023-02-28,Jaipur,North,Premium,Organic Search
+CUST1306,2023-03-24,Lucknow,North,Regular,Organic Search
+CUST1307,2024-11-15,Mumbai,West,Regular,Email
+CUST1308,2024-11-24,Mumbai,West,Regular,Email
+CUST1309,2024-01-31,Chennai,South,Budget,
+CUST1310,2023-04-15,Kolkata,East,Regular,Paid Ads
+CUST1311,2024-04-29,Hyderabad,South,Regular,Paid Ads
+CUST1312,2023-01-14,Delhi,North,Premium,Referral
+CUST1313,2024-03-08,Chennai,South,Regular,Referral
+CUST1314,2023-06-12,Delhi,North,Regular,Organic Search
+CUST1315,2023-05-20,Hyderabad,South,Premium,Organic Search
+CUST1316,2023-05-04,Pune,West,Premium,Paid Ads
+CUST1317,2023-05-28,Mumbai,West,Premium,Referral
+CUST1318,2024-10-30,Delhi,North,Regular,Referral
+CUST1319,2024-08-02,Delhi,North,Regular,Organic Search
+CUST1320,2023-05-05,Lucknow,North,Budget,Social Media
+CUST1321,2023-06-06,Hyderabad,South,Budget,Organic Search
+CUST1322,2024-09-11,Chennai,South,Regular,Social Media
+CUST1323,2023-01-15,Kolkata,East,Premium,Email
+CUST1324,2023-01-14,Delhi,North,Regular,Paid Ads
+CUST1325,2023-05-02,Ahmedabad,West,Premium,Organic Search
+CUST1326,2024-11-30,Lucknow,North,Regular,Social Media
+CUST1327,2024-01-31,Ahmedabad,West,Regular,Paid Ads
+CUST1328,2023-10-09,Mumbai,West,Regular,Referral
+CUST1329,2024-02-19,Lucknow,North,Regular,Paid Ads
+CUST1330,2024-09-03,Ahmedabad,West,Regular,Referral
+CUST1331,2023-01-31,Jaipur,North,Budget,Organic Search
+CUST1332,2024-03-05,Pune,West,Budget,Organic Search
+CUST1333,2023-03-17,Bengaluru,South,Regular,Paid Ads
+CUST1334,2024-03-06,Delhi,North,Regular,Organic Search
+CUST1335,2023-04-12,Hyderabad,South,Premium,Organic Search
+CUST1336,2023-07-30,Pune,West,Budget,Social Media
+CUST1337,2024-03-28,Chennai,South,Regular,Organic Search
+CUST1338,2023-07-03,Bengaluru,South,Regular,Organic Search
+CUST1339,2023-12-03,Bengaluru,South,Regular,Organic Search
+CUST1340,2023-11-13,Bengaluru,South,Budget,Organic Search
+CUST1341,2023-08-14,Hyderabad,South,Regular,Referral
+CUST1342,2025-01-04,Bengaluru,South,Regular,Email
+CUST1343,2023-09-22,Lucknow,North,Regular,Organic Search
+CUST1344,2024-04-10,Delhi,North,Regular,Referral
+CUST1345,2023-06-23,Ahmedabad,West,Regular,Social Media
+CUST1346,2023-11-27,Delhi,North,Regular,Email
+CUST1347,2023-06-25,Lucknow,North,Regular,Paid Ads
+CUST1348,2024-03-09,Delhi,North,Regular,Organic Search
+CUST1349,2024-02-27,Ahmedabad,West,Premium,Paid Ads
+CUST1350,2024-08-12,Jaipur,North,Budget,Referral
+CUST1351,2023-03-27,Bengaluru,South,Regular,Social Media
+CUST1352,2023-05-03,Chennai,South,Regular,Paid Ads
+CUST1353,2023-09-04,Chennai,South,Regular,Organic Search
+CUST1354,2023-07-03,Mumbai,West,Regular,Social Media
+CUST1355,2023-11-21,Ahmedabad,West,Regular,Referral
+CUST1356,2023-11-04,Ahmedabad,West,Budget,Paid Ads
+CUST1357,2024-08-04,Pune,West,Regular,Social Media
+CUST1358,2023-03-31,Bengaluru,South,Budget,Paid Ads
+CUST1359,2023-05-03,Jaipur,North,Budget,Paid Ads
+CUST1360,2023-07-13,Kolkata,East,Regular,Paid Ads
+CUST1361,2024-08-27,Delhi,North,,Referral
+CUST1362,2024-02-03,Chennai,South,Regular,Email
+CUST1363,2023-07-10,Ahmedabad,West,Regular,Paid Ads
+CUST1364,2023-09-30,Lucknow,North,Regular,Paid Ads
+CUST1365,2023-04-01,Bengaluru,South,Regular,Paid Ads
+CUST1366,2023-02-27,Delhi,North,Regular,Organic Search
+CUST1367,2024-04-13,Chennai,South,Regular,Organic Search
+CUST1368,2023-09-04,Ahmedabad,West,Budget,Organic Search
+CUST1369,2024-12-20,Delhi,North,Regular,Paid Ads
+CUST1370,2023-01-09,Delhi,North,Budget,Organic Search
+CUST1371,2023-02-20,Bengaluru,South,Premium,Paid Ads
+CUST1372,2023-01-08,Mumbai,West,Regular,Referral
+CUST1373,2024-05-07,Hyderabad,South,Premium,Organic Search
+CUST1374,2024-04-19,Bengaluru,South,Regular,Social Media
+CUST1375,2025-01-07,Bengaluru,South,Regular,Email
+CUST1376,2023-10-02,Lucknow,North,Budget,Social Media
+CUST1377,2024-02-04,Bengaluru,South,Regular,Organic Search
+CUST1378,2023-11-04,Hyderabad,South,Regular,Paid Ads
+CUST1379,2025-02-21,Delhi,North,Regular,Social Media
+CUST1380,2023-10-28,Mumbai,West,Regular,Paid Ads
+CUST1381,2023-03-03,Lucknow,North,Regular,Organic Search
+CUST1382,2023-08-22,Mumbai,West,Regular,Paid Ads
+CUST1383,2023-06-14,Bengaluru,South,Regular,Paid Ads
+CUST1384,2023-06-23,Pune,West,Premium,Organic Search
+CUST1385,2023-12-29,Ahmedabad,West,Premium,Social Media
+CUST1386,2024-10-26,Mumbai,West,Budget,Organic Search
+CUST1387,2023-04-05,Delhi,North,Regular,Paid Ads
+CUST1388,2023-02-21,Lucknow,North,Premium,Referral
+CUST1389,2023-07-30,Chennai,South,Budget,Organic Search
+CUST1390,2024-08-10,,,Premium,Social Media
+CUST1391,2023-08-25,Mumbai,West,Regular,Paid Ads
+CUST1392,2023-03-23,Chennai,South,Budget,Paid Ads
+CUST1393,2023-02-09,Delhi,North,Budget,Email
+CUST1394,2023-08-31,Lucknow,North,Budget,Paid Ads
+CUST1395,2023-04-20,Lucknow,North,Regular,Organic Search
+CUST1396,2024-04-22,Kolkata,East,Budget,Email
+CUST1397,2024-06-29,Bengaluru,South,Premium,Social Media
+CUST1398,2024-01-28,Bengaluru,South,Budget,Social Media
+CUST1399,2023-10-02,Delhi,North,Budget,Organic Search
+CUST1400,2024-05-18,Jaipur,North,Budget,Organic Search
+CUST1401,2023-01-07,Bengaluru,South,Regular,Social Media
+CUST1402,2023-12-07,Mumbai,West,Premium,Organic Search
+CUST1403,2025-03-19,Hyderabad,South,Regular,Organic Search
+CUST1404,2025-01-11,Bengaluru,South,Regular,Referral
+CUST1405,2024-03-27,Pune,West,Regular,Organic Search
+CUST1406,2023-12-02,Bengaluru,South,Budget,Organic Search
+CUST1407,2023-10-27,Kolkata,East,Regular,Organic Search
+CUST1408,2023-09-19,Pune,West,Regular,Paid Ads
+CUST1409,2024-09-30,Bengaluru,South,Regular,Social Media
+CUST1410,2024-03-04,Hyderabad,South,Premium,Referral
+CUST1411,2024-02-03,Lucknow,North,Premium,Organic Search
+CUST1412,2023-03-05,Hyderabad,South,Premium,Organic Search
+CUST1413,2023-07-13,Delhi,North,Budget,Paid Ads
+CUST1414,2023-04-23,Bengaluru,South,Budget,Paid Ads
+CUST1415,2024-02-20,Chennai,South,Regular,Paid Ads
+CUST1416,2023-08-01,Bengaluru,South,Regular,Email
+CUST1417,2024-08-25,Pune,West,Regular,Paid Ads
+CUST1418,2023-12-15,Bengaluru,South,Budget,Paid Ads
+CUST1419,2023-04-07,Delhi,North,Budget,Email
+CUST1420,2023-08-31,Jaipur,North,Regular,Organic Search
+CUST1421,2023-11-23,Lucknow,North,Budget,Email
+CUST1422,2023-02-05,Ahmedabad,West,Regular,Paid Ads
+CUST1423,2024-07-01,Pune,West,Regular,Paid Ads
+CUST1424,2023-10-24,Lucknow,North,Budget,Email
+CUST1425,2023-05-26,Hyderabad,South,Regular,Paid Ads
+CUST1426,2025-02-15,Mumbai,West,Regular,Paid Ads
+CUST1427,2024-01-31,Pune,West,Regular,Organic Search
+CUST1428,2023-05-25,Mumbai,West,Regular,Social Media
+CUST1429,2024-03-06,Jaipur,North,Regular,Social Media
+CUST1430,2025-03-14,Bengaluru,South,Regular,Organic Search
+CUST1431,2024-12-25,Pune,West,Regular,Social Media
+CUST1432,2024-07-11,Delhi,North,Regular,Social Media
+CUST1433,2023-06-08,Kolkata,East,Budget,Paid Ads
+CUST1434,2024-04-18,Chennai,South,Regular,Organic Search
+CUST1435,2024-02-08,Bengaluru,South,Budget,Paid Ads
+CUST1436,2023-08-01,Hyderabad,South,Regular,Organic Search
+CUST1437,2023-08-04,Hyderabad,South,Regular,
+CUST1438,2023-12-16,Mumbai,West,Regular,Paid Ads
+CUST1439,2023-01-12,Bengaluru,South,Budget,Organic Search
+CUST1440,2023-06-28,Ahmedabad,West,Premium,Organic Search
+CUST1441,2024-03-27,Lucknow,North,Budget,Social Media
+CUST1442,2023-05-28,Jaipur,North,Regular,Paid Ads
+CUST1443,2023-02-16,Delhi,North,Regular,Email
+CUST1444,2024-08-19,Bengaluru,South,Regular,Email
+CUST1445,2023-01-13,Chennai,South,Premium,Social Media
+CUST1446,2023-12-01,Bengaluru,South,Regular,Email
+CUST1447,2023-07-08,Mumbai,West,Regular,Referral
+CUST1448,2024-12-28,Jaipur,North,Regular,Paid Ads
+CUST1449,2023-01-18,Pune,West,Regular,Social Media
+CUST1450,2023-09-15,Ahmedabad,West,Regular,Organic Search
+CUST1451,2024-02-06,Hyderabad,South,Premium,Social Media
+CUST1452,2024-02-03,Hyderabad,South,Premium,Paid Ads
+CUST1453,2023-12-08,Hyderabad,South,Premium,Organic Search
+CUST1454,2024-01-27,Chennai,South,Premium,Organic Search
+CUST1455,2024-06-17,Kolkata,East,Regular,Email
+CUST1456,2024-02-25,Pune,West,Premium,Paid Ads
+CUST1457,2023-07-29,Delhi,North,Budget,Organic Search
+CUST1458,2024-01-05,Delhi,North,Regular,Organic Search
+CUST1459,2023-07-15,Mumbai,West,Premium,Paid Ads
+CUST1460,2024-08-15,Lucknow,North,Budget,Referral
+CUST1461,2024-01-12,Jaipur,North,,Referral
+CUST1462,2023-01-31,Kolkata,East,Regular,Paid Ads
+CUST1463,2023-05-06,Jaipur,North,Budget,Organic Search
+CUST1464,2023-09-01,Kolkata,East,Budget,Organic Search
+CUST1465,2023-07-13,Bengaluru,South,Budget,Paid Ads
+CUST1466,2023-08-22,Bengaluru,South,Premium,Referral
+CUST1467,2023-11-04,Bengaluru,South,Regular,Social Media
+CUST1468,2023-05-19,Mumbai,West,Budget,Paid Ads
+CUST1469,2023-02-17,Bengaluru,South,Budget,Social Media
+CUST1470,2023-07-04,Jaipur,North,Premium,Paid Ads
+CUST1471,2023-11-10,Hyderabad,South,Regular,Social Media
+CUST1472,2024-09-18,Mumbai,West,Regular,Paid Ads
+CUST1473,2023-01-21,Lucknow,North,Premium,Social Media
+CUST1474,2024-12-08,Bengaluru,South,Regular,Paid Ads
+CUST1475,2024-04-21,Bengaluru,South,Regular,Email
+CUST1476,2023-05-09,Pune,West,Regular,Paid Ads
+CUST1477,2023-08-13,Bengaluru,South,Premium,Organic Search
+CUST1478,2024-05-18,Delhi,North,Regular,Organic Search
+CUST1479,2023-10-15,Bengaluru,South,Premium,Paid Ads
+CUST1480,2023-02-18,Lucknow,North,Regular,Paid Ads
+CUST1481,2024-01-24,Lucknow,North,Premium,Social Media
+CUST1482,2024-03-24,Jaipur,North,Budget,Social Media
+CUST1483,2023-11-28,Mumbai,West,Premium,Organic Search
+CUST1484,2023-06-14,Mumbai,West,Regular,Social Media
+CUST1485,2024-04-29,Pune,West,Premium,Social Media
+CUST1486,2024-03-06,Jaipur,North,Premium,Paid Ads
+CUST1487,2023-05-02,Jaipur,North,Regular,Paid Ads
+CUST1488,2024-09-11,Ahmedabad,West,Premium,Organic Search
+CUST1489,2024-05-18,Delhi,North,Premium,Paid Ads
+CUST1490,2023-02-04,Bengaluru,South,Regular,Referral
+CUST1491,2024-01-05,Hyderabad,South,Regular,Email
+CUST1492,2024-03-19,Mumbai,West,Premium,Social Media
+CUST1493,2023-02-22,Hyderabad,South,Regular,Organic Search
+CUST1494,2024-08-30,Delhi,North,Regular,Social Media
+CUST1495,2024-03-09,Delhi,North,Regular,Social Media
+CUST1496,2024-10-08,Bengaluru,South,Regular,Paid Ads
+CUST1497,2023-04-14,Bengaluru,South,Premium,Referral
+CUST1498,2023-04-09,Chennai,South,Regular,Organic Search
+CUST1499,2023-06-06,Delhi,North,Regular,Organic Search
+CUST1500,2023-03-26,Chennai,South,Budget,Organic Search
+CUST1501,2024-05-26,Mumbai,West,Budget,Organic Search
+CUST1502,2023-05-21,Mumbai,West,Budget,Referral
+CUST1503,2024-10-12,Jaipur,North,Regular,Paid Ads
+CUST1504,2024-06-23,Kolkata,East,Premium,Organic Search
+CUST1505,2023-04-21,Delhi,North,Regular,Paid Ads
+CUST1506,2024-04-22,Chennai,South,Regular,Paid Ads
+CUST1507,2023-07-25,Bengaluru,South,Premium,Paid Ads
+CUST1508,2023-09-01,Bengaluru,South,Premium,Organic Search
+CUST1509,2025-01-04,Bengaluru,South,Regular,Social Media
+CUST1510,2023-10-17,Chennai,South,Regular,Organic Search
+CUST1511,2023-03-14,Jaipur,North,Premium,Referral
+CUST1512,2023-09-28,Delhi,North,Budget,Organic Search
+CUST1513,2024-07-10,Ahmedabad,West,Regular,Social Media
+CUST1514,2024-10-09,Mumbai,West,Budget,Referral
+CUST1515,2024-04-29,Delhi,North,Regular,Organic Search
+CUST1516,2023-06-24,Jaipur,North,Regular,Organic Search
+CUST1517,2023-11-22,Mumbai,West,Premium,Email
+CUST1518,2023-12-03,Delhi,North,Regular,Paid Ads
+CUST1519,2023-05-18,Delhi,North,Premium,Social Media
+CUST1520,2023-02-10,Hyderabad,South,Premium,Organic Search
+CUST1521,2024-11-15,Mumbai,West,Regular,Organic Search
+CUST1522,2023-01-04,Kolkata,East,Regular,Paid Ads
+CUST1523,2023-07-25,Kolkata,East,Premium,
+CUST1524,2024-10-18,Delhi,North,Budget,Organic Search
+CUST1525,2023-12-11,Bengaluru,South,,Referral
+CUST1526,2024-08-06,Ahmedabad,West,Regular,Social Media
+CUST1527,2023-10-14,Bengaluru,South,Regular,Organic Search
+CUST1528,2023-09-10,Delhi,North,Regular,Organic Search
+CUST1529,2023-12-30,Jaipur,North,Regular,Organic Search
+CUST1530,2024-11-16,Delhi,North,Premium,Paid Ads
+CUST1531,2023-06-23,Ahmedabad,West,Budget,Social Media
+CUST1532,2024-07-04,Kolkata,East,Regular,Paid Ads
+CUST1533,2024-01-15,Bengaluru,South,Premium,Organic Search
+CUST1534,2023-11-15,Bengaluru,South,Regular,Social Media
+CUST1535,2024-08-26,Kolkata,East,Budget,Social Media
+CUST1536,2023-02-12,Bengaluru,South,Budget,Paid Ads
+CUST1537,2023-06-15,Delhi,North,Budget,Social Media
+CUST1538,2023-05-11,Hyderabad,South,Regular,Organic Search
+CUST1539,2024-12-12,Mumbai,West,Regular,Social Media
+CUST1540,2024-06-13,Delhi,North,Regular,Paid Ads
+CUST1541,2024-12-16,Pune,West,Budget,Paid Ads
+CUST1542,2023-12-15,Hyderabad,South,Regular,Organic Search
+CUST1543,2024-09-20,Lucknow,North,Regular,Social Media
+CUST1544,2023-06-14,Pune,West,Regular,Social Media
+CUST1545,2024-02-07,Jaipur,North,Regular,Paid Ads
+CUST1546,2023-08-21,Delhi,North,Premium,Referral
+CUST1547,2024-04-14,Delhi,North,Regular,Referral
+CUST1548,2024-11-10,Bengaluru,South,Regular,Organic Search
+CUST1549,2023-06-06,Hyderabad,South,Budget,Social Media
+CUST1550,2023-11-05,Delhi,North,Regular,Paid Ads
+CUST1551,2024-10-30,Lucknow,North,Budget,Email
+CUST1552,2024-10-20,Jaipur,North,Regular,Organic Search
+CUST1553,2023-12-24,Delhi,North,Budget,Organic Search
+CUST1554,2023-03-09,Ahmedabad,West,Premium,Paid Ads
+CUST1555,2023-04-11,Bengaluru,South,Budget,Organic Search
+CUST1556,2023-03-25,Bengaluru,South,Regular,
+CUST1557,2023-08-28,Mumbai,West,Regular,Paid Ads
+CUST1558,2023-10-23,Ahmedabad,West,Regular,Organic Search
+CUST1559,2023-09-27,Delhi,North,Regular,Paid Ads
+CUST1560,2024-02-15,Delhi,North,Regular,Referral
+CUST1561,2023-06-08,Hyderabad,South,Budget,Referral
+CUST1562,2023-05-31,Bengaluru,South,Budget,Paid Ads
+CUST1563,2024-02-12,Hyderabad,South,Regular,Organic Search
+CUST1564,2023-03-20,Hyderabad,South,Regular,Organic Search
+CUST1565,2023-09-06,Bengaluru,South,Regular,Referral
+CUST1566,2025-03-16,Hyderabad,South,Budget,Social Media
+CUST1567,2023-11-11,Mumbai,West,Budget,Social Media
+CUST1568,2024-01-14,Delhi,North,Regular,Referral
+CUST1569,2023-05-03,Delhi,North,Budget,Organic Search
+CUST1570,2023-01-08,Delhi,North,Regular,Social Media
+CUST1571,2023-03-16,Delhi,North,Budget,Organic Search
+CUST1572,2024-01-28,Mumbai,West,Budget,Organic Search
+CUST1573,2024-03-21,Bengaluru,South,Budget,Paid Ads
+CUST1574,2023-11-09,Chennai,South,Premium,Paid Ads
+CUST1575,2023-08-06,Ahmedabad,West,Regular,Email
+CUST1576,2023-05-09,Delhi,North,Premium,Paid Ads
+CUST1577,2023-04-01,Bengaluru,South,Budget,
+CUST1578,2023-04-29,Mumbai,West,Regular,Social Media
+CUST1579,2023-08-03,Delhi,North,Regular,Social Media
+CUST1580,2024-06-11,Lucknow,North,Budget,Email
+CUST1581,2023-04-08,Mumbai,West,Premium,Paid Ads
+CUST1582,2024-02-05,Lucknow,North,Regular,Paid Ads
+CUST1583,2024-11-05,Chennai,South,Regular,Organic Search
+CUST1584,2024-01-27,Bengaluru,South,Regular,Organic Search
+CUST1585,2023-12-07,Bengaluru,South,Premium,Referral
+CUST1586,2023-11-09,Delhi,North,Premium,Paid Ads
+CUST1587,2024-07-17,Chennai,South,Regular,Paid Ads
+CUST1588,2024-02-20,Bengaluru,South,Regular,Organic Search
+CUST1589,2024-07-12,Jaipur,North,Regular,Paid Ads
+CUST1590,2023-01-14,Bengaluru,South,Premium,Social Media
+CUST1591,2024-08-12,Pune,West,Regular,Organic Search
+CUST1592,2024-11-11,Mumbai,West,Regular,Referral
+CUST1593,2024-09-18,Delhi,North,Regular,Social Media
+CUST1594,2023-12-03,Pune,West,Budget,Referral
+CUST1595,2023-02-25,Delhi,North,Regular,Organic Search
+CUST1596,2024-04-25,Jaipur,North,Regular,Social Media
+CUST1597,2023-10-12,Delhi,North,Budget,Organic Search
+CUST1598,2024-05-20,Kolkata,East,Regular,Paid Ads
+CUST1599,2024-06-25,Lucknow,North,Regular,Social Media
+CUST1600,2023-11-01,Mumbai,West,Premium,Social Media
+CUST1601,2024-02-01,Mumbai,West,Premium,Organic Search
+CUST1602,2024-05-25,Hyderabad,South,Premium,Referral
+CUST1603,2023-07-17,Ahmedabad,West,Budget,Organic Search
+CUST1604,2024-01-07,Hyderabad,South,Budget,Social Media
+CUST1605,2024-11-23,Mumbai,West,Premium,Email
+CUST1606,2024-06-12,Delhi,North,Regular,Paid Ads
+CUST1607,2023-12-12,Ahmedabad,West,Regular,Referral
+CUST1608,2023-12-12,Mumbai,West,Regular,Social Media
+CUST1609,2023-07-14,Chennai,South,Regular,Referral
+CUST1610,2023-07-16,Hyderabad,South,Regular,Social Media
+CUST1611,2023-06-20,Pune,West,Budget,Social Media
+CUST1612,2023-01-19,Kolkata,East,Regular,Organic Search
+CUST1613,2023-11-13,Ahmedabad,West,Regular,Social Media
+CUST1614,2023-04-09,Lucknow,North,Regular,Organic Search
+CUST1615,2024-01-06,Pune,West,Regular,Email
+CUST1616,2024-08-30,Delhi,North,Budget,Organic Search
+CUST1617,2023-06-15,Chennai,South,Premium,Organic Search
+CUST1618,2023-04-26,Delhi,North,Budget,Referral
+CUST1619,2023-03-17,Mumbai,West,Budget,Organic Search
+CUST1620,2024-03-17,Ahmedabad,West,Budget,Paid Ads
+CUST1621,2023-10-04,Delhi,North,Regular,Social Media
+CUST1622,2024-06-24,Delhi,North,Regular,Organic Search
+CUST1623,2023-04-29,Bengaluru,South,Budget,Organic Search
+CUST1624,2023-04-20,Delhi,North,Budget,Paid Ads
+CUST1625,2023-11-14,Pune,West,Regular,Organic Search
+CUST1626,2023-09-19,Mumbai,West,Budget,Organic Search
+CUST1627,2024-04-06,Jaipur,North,Regular,Organic Search
+CUST1628,2023-08-12,Jaipur,North,Regular,Paid Ads
+CUST1629,2024-05-12,Bengaluru,South,Budget,Paid Ads
+CUST1630,2023-06-18,Kolkata,East,Regular,Organic Search
+CUST1631,2024-09-26,Delhi,North,Regular,Social Media
+CUST1632,2023-07-10,Kolkata,East,Budget,Social Media
+CUST1633,2023-12-22,,,Budget,Organic Search
+CUST1634,2023-02-19,Bengaluru,South,Budget,Paid Ads
+CUST1635,2024-12-25,Bengaluru,South,Regular,Referral
+CUST1636,2023-12-04,Bengaluru,South,Budget,Social Media
+CUST1637,2024-02-20,Chennai,South,Premium,Paid Ads
+CUST1638,2023-01-24,Pune,West,Regular,Paid Ads
+CUST1639,2024-02-22,Pune,West,Regular,Organic Search
+CUST1640,2023-03-01,Mumbai,West,Budget,Referral
+CUST1641,2024-08-25,Delhi,North,Budget,Email
+CUST1642,2024-02-22,Bengaluru,South,Budget,Email
+CUST1643,2024-01-29,Delhi,North,Regular,Organic Search
+CUST1644,2024-06-19,Lucknow,North,Regular,Paid Ads
+CUST1645,2023-08-29,Delhi,North,Regular,Organic Search
+CUST1646,2023-12-16,Jaipur,North,Regular,Paid Ads
+CUST1647,2023-12-09,Bengaluru,South,Premium,Paid Ads
+CUST1648,2024-09-30,Bengaluru,South,Regular,Social Media
+CUST1649,2023-06-30,Mumbai,West,Budget,Organic Search
+CUST1650,2023-06-17,Delhi,North,Budget,Email
+CUST1651,2023-10-24,Mumbai,West,Budget,Organic Search
+CUST1652,2023-08-09,,,Regular,Organic Search
+CUST1653,2024-10-08,Bengaluru,South,Regular,Referral
+CUST1654,2023-04-29,Ahmedabad,West,Premium,Social Media
+CUST1655,2023-12-30,Pune,West,Regular,Paid Ads
+CUST1656,2023-03-24,Pune,West,Regular,Social Media
+CUST1657,2023-02-18,Kolkata,East,Regular,Organic Search
+CUST1658,2024-09-26,Bengaluru,South,Premium,Organic Search
+CUST1659,2024-02-13,Pune,West,Regular,Paid Ads
+CUST1660,2023-12-03,Pune,West,Regular,Paid Ads
+CUST1661,2024-06-11,Delhi,North,Regular,Social Media
+CUST1662,2023-02-03,Hyderabad,South,Regular,Organic Search
+CUST1663,2023-08-02,Mumbai,West,Regular,Social Media
+CUST1664,2023-04-18,Lucknow,North,Regular,Referral
+CUST1665,2024-01-14,Kolkata,East,Regular,Organic Search
+CUST1666,2023-01-21,Bengaluru,South,Regular,Organic Search
+CUST1667,2024-08-15,Delhi,North,Premium,Paid Ads
+CUST1668,2024-03-20,Delhi,North,Budget,Referral
+CUST1669,2023-11-19,Delhi,North,Premium,Social Media
+CUST1670,2023-10-17,Ahmedabad,West,Regular,Social Media
+CUST1671,2023-10-05,Delhi,North,Regular,Paid Ads
+CUST1672,2023-07-16,Hyderabad,South,Regular,Organic Search
+CUST1673,2023-06-28,Hyderabad,South,Regular,Paid Ads
+CUST1674,2024-03-26,Ahmedabad,West,Budget,Organic Search
+CUST1675,2023-02-01,Bengaluru,South,Regular,Social Media
+CUST1676,2024-09-25,Mumbai,West,Regular,Organic Search
+CUST1677,2024-01-02,Delhi,North,Regular,Organic Search
+CUST1678,2023-05-19,Bengaluru,South,Premium,Paid Ads
+CUST1679,2023-01-04,Delhi,North,Regular,Paid Ads
+CUST1680,2023-02-18,Delhi,North,Regular,Social Media
+CUST1681,2024-10-26,Mumbai,West,Regular,Paid Ads
+CUST1682,2024-04-20,Delhi,North,Budget,Email
+CUST1683,2023-11-15,Mumbai,West,Budget,Referral
+CUST1684,2023-01-20,Bengaluru,South,Budget,
+CUST1685,2023-07-09,Chennai,South,Regular,Social Media
+CUST1686,2023-06-26,Ahmedabad,West,Budget,Social Media
+CUST1687,2023-08-10,Chennai,South,Regular,Social Media
+CUST1688,2023-06-14,Mumbai,West,Regular,Paid Ads
+CUST1689,2023-07-18,Chennai,South,Budget,Paid Ads
+CUST1690,2024-01-14,Pune,West,Regular,Social Media
+CUST1691,2023-05-30,Jaipur,North,Budget,Organic Search
+CUST1692,2024-02-04,Hyderabad,South,Budget,Organic Search
+CUST1693,2023-07-07,Lucknow,North,Premium,Referral
+CUST1694,2024-04-17,Delhi,North,Regular,Organic Search
+CUST1695,2023-06-11,Lucknow,North,Regular,Paid Ads
+CUST1696,2023-07-10,Mumbai,West,Budget,Social Media
+CUST1697,2023-06-04,Mumbai,West,Budget,Organic Search
+CUST1698,2023-01-14,Pune,West,Premium,Referral
+CUST1699,2023-12-20,Hyderabad,South,Premium,Organic Search
+CUST1700,2023-01-14,Mumbai,West,Premium,Referral
+CUST1701,2023-11-17,Pune,West,Regular,Referral
+CUST1702,2023-05-17,Mumbai,West,Premium,Organic Search
+CUST1703,2024-05-03,Chennai,South,Budget,Organic Search
+CUST1704,2023-06-11,Delhi,North,Regular,Paid Ads
+CUST1705,2023-11-14,Delhi,North,Budget,Paid Ads
+CUST1706,2023-05-30,Pune,West,,Organic Search
+CUST1707,2023-11-18,Bengaluru,South,Regular,Email
+CUST1708,2023-02-28,Chennai,South,Premium,Organic Search
+CUST1709,2024-04-20,Ahmedabad,West,Budget,Referral
+CUST1710,2024-05-20,Chennai,South,Premium,Organic Search
+CUST1711,2023-06-05,Mumbai,West,Premium,Email
+CUST1712,2024-09-13,Delhi,North,Regular,Organic Search
+CUST1713,2024-04-24,Delhi,North,Budget,Paid Ads
+CUST1714,2024-07-20,Delhi,North,Premium,Social Media
+CUST1715,2023-08-30,Mumbai,West,Regular,Organic Search
+CUST1716,2023-08-30,Pune,West,Budget,Referral
+CUST1717,2024-06-03,Mumbai,West,Budget,Organic Search
+CUST1718,2023-06-26,Ahmedabad,West,Premium,Paid Ads
+CUST1719,2023-10-31,Pune,West,Premium,Paid Ads
+CUST1720,2023-03-10,Bengaluru,South,Regular,Social Media
+CUST1721,2023-04-30,Bengaluru,South,Regular,Organic Search
+CUST1722,2024-07-22,Mumbai,West,Regular,Organic Search
+CUST1723,2023-03-08,Mumbai,West,Regular,Organic Search
+CUST1724,2023-11-08,Ahmedabad,West,Regular,Paid Ads
+CUST1725,2024-11-21,Ahmedabad,West,Premium,Organic Search
+CUST1726,2023-10-21,Mumbai,West,Regular,Email
+CUST1727,2024-07-30,Mumbai,West,Premium,Paid Ads
+CUST1728,2023-01-26,Bengaluru,South,Regular,Social Media
+CUST1729,2024-07-12,Bengaluru,South,Premium,Paid Ads
+CUST1730,2023-08-13,Delhi,North,Budget,Organic Search
+CUST1731,2023-02-06,Pune,West,,Paid Ads
+CUST1732,2023-03-13,Hyderabad,South,Premium,Organic Search
+CUST1733,2025-01-18,Delhi,North,Premium,Paid Ads
+CUST1734,2023-06-23,Chennai,South,Regular,Paid Ads
+CUST1735,2024-07-10,Jaipur,North,Premium,Paid Ads
+CUST1736,2023-01-29,Pune,West,Regular,Email
+CUST1737,2024-02-14,Mumbai,West,,Organic Search
+CUST1738,2024-10-31,Delhi,North,Regular,Paid Ads
+CUST1739,2024-08-11,Hyderabad,South,Premium,Organic Search
+CUST1740,2023-05-12,Pune,West,Regular,Paid Ads
+CUST1741,2023-04-30,Kolkata,East,Regular,Social Media
+CUST1742,2023-04-17,Lucknow,North,Budget,Organic Search
+CUST1743,2023-01-06,Hyderabad,South,Premium,Social Media
+CUST1744,2023-06-17,Hyderabad,South,Budget,Paid Ads
+CUST1745,2024-04-13,Ahmedabad,West,Budget,Organic Search
+CUST1746,2023-04-08,Jaipur,North,Premium,Email
+CUST1747,2024-02-25,Bengaluru,South,Premium,Paid Ads
+CUST1748,2023-04-08,Ahmedabad,West,Regular,Referral
+CUST1749,2024-07-02,Hyderabad,South,Budget,Paid Ads
+CUST1750,2023-10-09,Mumbai,West,Regular,Email
+CUST1751,2023-07-13,,,Regular,Organic Search
+CUST1752,2023-05-16,Delhi,North,Budget,Paid Ads
+CUST1753,2023-03-08,Bengaluru,South,Budget,Referral
+CUST1754,2023-08-19,Kolkata,East,Regular,Paid Ads
+CUST1755,2023-03-12,Delhi,North,Regular,Paid Ads
+CUST1756,2024-05-01,Bengaluru,South,Budget,Email
+CUST1757,2023-04-17,Hyderabad,South,Regular,Social Media
+CUST1758,2023-08-18,,,Budget,Social Media
+CUST1759,2023-11-24,Delhi,North,Premium,Social Media
+CUST1760,2023-12-07,Bengaluru,South,Premium,Referral
+CUST1761,2023-01-15,Bengaluru,South,Budget,Referral
+CUST1762,2023-04-10,,,Regular,Social Media
+CUST1763,2024-03-06,Chennai,South,Premium,Organic Search
+CUST1764,2023-05-09,Pune,West,Premium,Organic Search
+CUST1765,2023-04-01,Hyderabad,South,Regular,Social Media
+CUST1766,2023-09-18,Hyderabad,South,Budget,Referral
+CUST1767,2023-04-29,Chennai,South,Premium,Paid Ads
+CUST1768,2025-02-05,Pune,West,Premium,Organic Search
+CUST1769,2023-01-17,Lucknow,North,Regular,Organic Search
+CUST1770,2024-04-17,Pune,West,Budget,Paid Ads
+CUST1771,2023-02-12,Delhi,North,Regular,Referral
+CUST1772,2023-12-31,Bengaluru,South,Budget,Organic Search
+CUST1773,2024-02-04,Delhi,North,Budget,Social Media
+CUST1774,2023-09-18,Pune,West,Regular,Referral
+CUST1775,2024-03-06,Delhi,North,,Email
+CUST1776,2023-08-27,Mumbai,West,Regular,Organic Search
+CUST1777,2023-04-21,Lucknow,North,Regular,Email
+CUST1778,2023-12-03,Bengaluru,South,Regular,Social Media
+CUST1779,2023-04-22,Chennai,South,Budget,Referral
+CUST1780,2024-04-22,Delhi,North,Budget,Organic Search
+CUST1781,2023-02-28,Chennai,South,Budget,Paid Ads
+CUST1782,2023-05-14,Hyderabad,South,Budget,Social Media
+CUST1783,2023-03-15,Mumbai,West,Regular,Paid Ads
+CUST1784,2024-02-20,Bengaluru,South,Budget,Paid Ads
+CUST1785,2024-10-15,Mumbai,West,Budget,Social Media
+CUST1786,2025-02-13,Delhi,North,Regular,Social Media
+CUST1787,2024-03-10,Pune,West,Premium,Organic Search
+CUST1788,2023-09-08,Delhi,North,Regular,Paid Ads
+CUST1789,2024-11-04,Hyderabad,South,Budget,Organic Search
+CUST1790,2023-07-29,Hyderabad,South,Regular,Email
+CUST1791,2024-03-03,Chennai,South,Budget,Email
+CUST1792,2024-12-23,Ahmedabad,West,Premium,Organic Search
+CUST1793,2023-07-13,Ahmedabad,West,Regular,Organic Search
+CUST1794,2024-08-24,Kolkata,East,Regular,Organic Search
+CUST1795,2024-04-03,Lucknow,North,Premium,Paid Ads
+CUST1796,2024-06-02,Delhi,North,Budget,Referral
+CUST1797,2024-03-22,Ahmedabad,West,Premium,Paid Ads
+CUST1798,2023-02-27,Mumbai,West,Budget,
+CUST1799,2023-10-25,Mumbai,West,Regular,Organic Search
+CUST1800,2024-09-14,Delhi,North,Budget,Organic Search
+CUST1801,2023-09-16,Ahmedabad,West,Regular,Referral
+CUST1802,2024-04-22,Lucknow,North,Premium,Social Media
+CUST1803,2023-01-19,,,Premium,Social Media
+CUST1804,2024-10-04,Delhi,North,Premium,Paid Ads
+CUST1805,2023-05-23,Mumbai,West,Regular,Email
+CUST1806,2024-02-28,Hyderabad,South,Budget,Paid Ads
+CUST1807,2023-09-21,Mumbai,West,Regular,Referral
+CUST1808,2023-12-30,Bengaluru,South,Regular,Referral
+CUST1809,2024-06-10,Bengaluru,South,Regular,Paid Ads
+CUST1810,2024-05-25,Mumbai,West,Regular,Referral
+CUST1811,2024-04-25,Chennai,South,Regular,Organic Search
+CUST1812,2023-10-09,Bengaluru,South,Regular,Social Media
+CUST1813,2023-06-18,Ahmedabad,West,Budget,Organic Search
+CUST1814,2023-02-25,Delhi,North,Budget,Paid Ads
+CUST1815,2024-08-11,Delhi,North,Regular,Organic Search
+CUST1816,2023-10-03,Kolkata,East,Premium,Organic Search
+CUST1817,2024-09-28,Chennai,South,Premium,Organic Search
+CUST1818,2023-12-19,Hyderabad,South,Regular,Paid Ads
+CUST1819,2023-03-08,Hyderabad,South,Regular,Social Media
+CUST1820,2023-05-29,Delhi,North,Budget,Paid Ads
+CUST1821,2023-03-10,Chennai,South,Regular,Paid Ads
+CUST1822,2023-02-11,Pune,West,Regular,Email
+CUST1823,2024-03-03,Chennai,South,Budget,Email
+CUST1824,2023-01-07,Delhi,North,Regular,Organic Search
+CUST1825,2023-01-10,Lucknow,North,Budget,Paid Ads
+CUST1826,2023-09-15,Bengaluru,South,Premium,Social Media
+CUST1827,2023-09-02,Chennai,South,Regular,Social Media
+CUST1828,2023-12-10,Bengaluru,South,Budget,Paid Ads
+CUST1829,2023-10-26,Mumbai,West,Budget,Social Media
+CUST1830,2025-01-09,Mumbai,West,Budget,
+CUST1831,2023-08-13,Kolkata,East,Regular,Paid Ads
+CUST1832,2023-02-03,Mumbai,West,Budget,Social Media
+CUST1833,2023-07-14,Pune,West,Regular,Social Media
+CUST1834,2023-06-16,Ahmedabad,West,Regular,Referral
+CUST1835,2024-07-13,Mumbai,West,Premium,Organic Search
+CUST1836,2023-09-15,Ahmedabad,West,Regular,Organic Search
+CUST1837,2023-06-01,Mumbai,West,Regular,Organic Search
+CUST1838,2023-04-09,Chennai,South,Premium,Organic Search
+CUST1839,2024-07-08,Hyderabad,South,Budget,Organic Search
+CUST1840,2025-01-25,Hyderabad,South,Budget,Paid Ads
+CUST1841,2023-12-08,Ahmedabad,West,Budget,Paid Ads
+CUST1842,2023-11-27,Pune,West,Premium,Social Media
+CUST1843,2023-07-10,Bengaluru,South,Budget,Paid Ads
+CUST1844,2024-01-30,Chennai,South,Premium,Organic Search
+CUST1845,2023-12-08,Ahmedabad,West,Regular,Social Media
+CUST1846,2023-06-30,Bengaluru,South,Budget,Organic Search
+CUST1847,2023-09-11,,,Premium,Referral
+CUST1848,2023-01-04,Bengaluru,South,Premium,Organic Search
+CUST1849,2024-01-07,Bengaluru,South,Premium,Paid Ads
+CUST1850,2023-05-13,Jaipur,North,Regular,Referral
+CUST1513,2024-07-10,Ahmedabad,West,Regular,Social Media
+CUST1358,2023-03-31,Bengaluru,South,Budget,Paid Ads
+CUST1111,2024-03-23,Delhi,North,Regular,Organic Search
+CUST1685,2023-07-09,Chennai,South,Regular,Social Media
+CUST1040,2023-06-10,Bengaluru,South,Budget,Referral
+CUST1067,2023-02-21,Pune,West,Budget,Social Media
+CUST1757,2023-04-17,Hyderabad,South,Regular,Social Media
+CUST1261,2024-01-08,Mumbai,West,Regular,Paid Ads
